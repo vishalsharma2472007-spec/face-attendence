@@ -147,8 +147,5 @@ pages["forgot"] = main_card(right_frame,show_page)
 
 #------------------------internly register show------------------------------------------------------
 show_page("register")
-# main_card(right_frame,show_page)
-
-
 if __name__ == "__main__":
     root.mainloop()

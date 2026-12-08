@@ -15,9 +15,15 @@ LINE = "#2a3552"
 
 
 def forget_password(parent,show_page):
+
+    #------------------------------forget card---------------------------
+
     body = ctk.CTkFrame(parent, fg_color="transparent")
     body.grid(row=1, column=0, padx=40, pady=20,sticky="nsew",columnspan=2)
     body.grid_columnconfigure((0,1), weight=1)
+
+
+    #---------------------------------key frame---------------------------------
 
     key_frame = ctk.CTkFrame(
     body,
@@ -25,11 +31,9 @@ def forget_password(parent,show_page):
     height=60,
     corner_radius=30,
     fg_color="#26335A"
-)
+    )
 
     key_frame.grid(row=0, column=0, pady=(0, 14), columnspan=2)
-
-
     key_frame.grid_propagate(False)
 
     ctk.CTkLabel(
@@ -49,14 +53,14 @@ def forget_password(parent,show_page):
         fg_color="transparent"
     ).grid(row=1,column=0,columnspan=2)
 
-
+    #------------------------------email/mobile segment-------------------------------
 
     mode = {"v":"email"}
     def change_mode(choice):
             mode["v"] = choice
             if choice == "Email":
                 label.configure(text="Registered Email")
-                entry.configure(placeholder_text="Enter Your Email")
+                entry.configure(placeholder_text="Enter Email")
             else:
                 label.configure(text="Registered Mobile Number")
                 entry.configure(placeholder_text="10 digit mobile number")
@@ -80,6 +84,8 @@ def forget_password(parent,show_page):
 
     segment.set("Email")
 
+    #---------------------------email/mobile field-----------------------------
+
     label = ctk.CTkLabel(body,
                          text="Registered Email",
                          text_color=TEXT_GREY,
@@ -91,15 +97,21 @@ def forget_password(parent,show_page):
                          height=44,
                          corner_radius=10,
                          fg_color=FIELD_BG,
-                         bg_color=FIELD_BORDER,
+                         bg_color="transparent",
+                         border_color=FIELD_BORDER,
                          text_color=TEXT,
-                         placeholder_text="Enter Your Email")
+                         placeholder_text="Enter Email")
                                                   
     entry.grid(row=5,column=0,columnspan=2,sticky="ew",padx=4,pady=(18,0))
 
+    #-----------------------------send otp buttton-----------------------------
 
     helper.button(body,"Send OTP",BLUE,BLUE,None,6,0,0)
+
+    #--------------------------------back to login button----------------------
+
     helper.anchor_link(body,'< Back to Login',BLUE,7,0,lambda:show_page("login"),"ew",2)
+
     return body
     
 

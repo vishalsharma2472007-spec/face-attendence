@@ -31,17 +31,17 @@ def registration(parent,show_page):
     #-------------------------Full name--------------------------------
 
     helpers.make_label(card,"Full Name",2,0,TEXT_GREY)
-    name_entry = helpers.make_entry(card,3,0,Field_width,FIELD_BG,FIELD_BORDER)
+    name_entry = helpers.make_entry(card,3,0,Field_width,FIELD_BG,FIELD_BORDER,"Enter Full Name")
 
     #-------------------------Mobile Number------------------------------------
 
     helpers.make_label(card,"Mobile Number",2,1,TEXT_GREY)
-    mobile_entry = helpers.make_entry(card,3,1,Field_width,FIELD_BG,FIELD_BORDER)
+    mobile_entry = helpers.make_entry(card,3,1,Field_width,FIELD_BG,FIELD_BORDER,"Enter Mobile Number")
 
     #-------------------------Email Entry---------------------------------------
 
     helpers.make_label(card,"Email",5,0,TEXT_GREY)
-    email_entry = helpers.make_entry(card,6,0,Field_width,FIELD_BG,FIELD_BORDER,2)
+    email_entry = helpers.make_entry(card,6,0,Field_width,FIELD_BG,FIELD_BORDER,"Enter Email",2)
 
     #----------------------------desingation menu------------------------------
 
@@ -54,12 +54,12 @@ def registration(parent,show_page):
 
     #----------------------------password------------------------------------------
     helpers.make_label(card,"Password",9,0,TEXT_GREY)
-    password_entry = helpers.make_password(card,10,0,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY)
+    password_entry = helpers.make_password(card,10,0,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY,"Enter Password")
 
     #----------------------------Confirm Password-----------------------------------
 
     helpers.make_label(card,"Confirm Password",9,1,TEXT_GREY)
-    confirm_pass = helpers.make_password(card,10,1,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY)
+    confirm_pass = helpers.make_password(card,10,1,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY,"Enter Confirm Password")
 
 
     #------------------------------strenght bars----------------------------------------

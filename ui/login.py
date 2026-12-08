@@ -33,14 +33,14 @@ def login(parent,show_page):
 
 
     helpers.make_label(card,"Email/Mobile",3,0,TEXT_GREY)
-    email_entry = helpers.make_entry(card,4,0,Field_width,FIELD_BG,FIELD_BORDER,2)
+    email_entry = helpers.make_entry(card,4,0,Field_width,FIELD_BG,FIELD_BORDER,"Enter Email/Mobile Number",2)
 
     
     #----------------------------Password-----------------------------------
 
 
     helpers.make_label(card,"Password",5,0,TEXT_GREY)
-    password = helpers.make_password(card,6,0,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY,2)
+    password = helpers.make_password(card,6,0,Field_width,FIELD_BG,FIELD_BORDER,TEXT_GREY,"Enter Password",2)
     
 
     #--------------------------remeber----------------------------------------

@@ -1,5 +1,6 @@
 import customtkinter as ctk
 from forgot import forget_password
+from verify import verify_page
 
 
 Field_width = 240
@@ -55,6 +56,8 @@ def main_card(parent,show_page):
                         ).grid(row=0, column=i * 2 + 1, sticky="ew")
 
     
-    
+    #--------------------------pages-----------------------------------------
     forget_password(card,show_page)
+    
+
     return card

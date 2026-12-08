@@ -9,9 +9,9 @@ def make_label(parent,text,row,col,color,columnspan=1):
 
 #----------------------Entry creating module-----------------------------------
 
-def make_entry(parent,row, col,width,fg_color,b_color, colspan=1):
+def make_entry(parent,row, col,width,fg_color,b_color,placeholder, colspan=1):
     entry = ctk.CTkEntry(parent, width=width, height=44, corner_radius=10,
-                         fg_color=fg_color, border_color=b_color, text_color="white")
+                         fg_color=fg_color, border_color=b_color, text_color="white",placeholder_text=placeholder)
     entry.grid(row=row, column=col, columnspan=colspan, sticky="ew", padx=20, pady=(4, 0))
     return entry
 
@@ -38,14 +38,14 @@ def toggle_password(entry):
 
 #------------------------------------password entry create module---------------------------
 
-def make_password(parent,row, col,width,fg_color,b_color,color,colspan = 1):
+def make_password(parent,row, col,width,fg_color,b_color,color,placeholder,colspan = 1):
     box = ctk.CTkFrame(parent, width=width, height=44, corner_radius=10,
                        fg_color=fg_color, border_width=2, border_color=b_color)
     box.grid(row=row, column=col, sticky="ew", padx=20, pady=(4, 0),columnspan=colspan)
     box.pack_propagate(False)
 
     entry = ctk.CTkEntry(box, show="•", fg_color="transparent", border_width=0,
-                         text_color="white")
+                         text_color="white",placeholder_text=placeholder)
     entry.pack(side="left", fill="both", expand=True, padx=(5, 0))
 
     eye = ctk.CTkButton(box, text="👁", width=30, fg_color="transparent",
