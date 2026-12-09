@@ -57,7 +57,7 @@ def main_card(parent,show_page):
 
     
     #--------------------------pages-----------------------------------------
-    forget_password(card,show_page)
-    
+    # forget_password(card,show_page)
+    verify_page(card)
 
     return card
