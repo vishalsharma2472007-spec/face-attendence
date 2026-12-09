@@ -1,4 +1,5 @@
 import customtkinter as ctk
+import theme
 from register import registration
 from login import login
 from reset_main import main_card
@@ -17,19 +18,12 @@ ctk.set_default_color_theme("blue")
 root.grid_columnconfigure((0,1),weight=1,uniform="Panel")
 root.grid_rowconfigure(0,weight=1)
 
-#-----------basic color---------------------
-
-LEFT_BG = "#1e2a7a"
-RIGHT_BG = "#0d1220"
-GREEN = "#22c55e"
-
-
 #----------------left panel create-------------------
 
 left_frame = ctk.CTkFrame(root,
-                          fg_color=LEFT_BG,
+                          fg_color=theme.LEFT_BG,
                           corner_radius=0,
-                          bg_color=LEFT_BG)
+                          bg_color=theme.LEFT_BG)
 left_frame.grid(row=0,column=0,sticky="nsew")
 
 #-------------------logo and name---------------------
@@ -62,7 +56,7 @@ ctk.CTkLabel(name_frame, text="of Information Technology",
 
 #----------------------face picture -------------------------
 
-canvas = ctk.CTkCanvas(left_frame, width=220, height=220, bg=LEFT_BG, highlightthickness=0)
+canvas = ctk.CTkCanvas(left_frame, width=220, height=220, bg=theme.LEFT_BG, highlightthickness=0)
 canvas.pack(pady=(100, 0))
 corner_color = "#a9b6ff"
 canvas.create_line(2, 30, 2, 2, 30, 2, fill=corner_color, width=4)
@@ -105,7 +99,7 @@ for text in features:
     row = ctk.CTkFrame(features_frame, fg_color="transparent")
     row.pack(anchor="w", pady=6)
     ctk.CTkLabel(row, text="✓", width=24, height=24, corner_radius=12,
-                 fg_color="#2a6a8a", text_color=GREEN,
+                 fg_color="#2a6a8a", text_color=theme.GREEN,
                  font=ctk.CTkFont(size=12, weight="bold")).pack(side="left")
     ctk.CTkLabel(row, text=text, font=ctk.CTkFont(size=14),
                  text_color="#e3e7ff").pack(side="left", padx=12)
@@ -118,7 +112,7 @@ ctk.CTkLabel(left_frame, text="© 2026 Mahamaya Polytechnic of Information Techn
 
 #--------------------right panel-------------------------------
 
-right_frame = ctk.CTkFrame(root, corner_radius=0, fg_color=RIGHT_BG,bg_color=RIGHT_BG)
+right_frame = ctk.CTkFrame(root, corner_radius=0, fg_color=theme.RIGHT_BG,bg_color=theme.RIGHT_BG)
 right_frame.grid(row=0,column=1,sticky="nsew")
 right_frame.grid_rowconfigure(0, weight=1)
 right_frame.grid_columnconfigure(0, weight=1)

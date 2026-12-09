@@ -1,0 +1,12 @@
+Field_width = 240
+LEFT_BG = "#1e2a7a"
+RIGHT_BG = "#0d1220"
+CARD_BG = "#161e33"
+FIELD_BG = "#1d2742"
+FIELD_BORDER = "#2a3558"
+TEXT_GREY = "#8f9ab8"
+BLUE = "#5b7bff"
+GREEN = "#22c55e"
+MUTED = "#8c97b2"
+TEXT = "#f3f6fc"
+LINE = "#2a3552"  
